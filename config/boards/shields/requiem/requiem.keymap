@@ -1,0 +1,39 @@
+/*
+ * Copyright (c) 2020 The ZMK Contributors
+ *
+ * SPDX-License-Identifier: MIT
+ */
+
+#include <behaviors.dtsi>
+#include <dt-bindings/zmk/keys.h>
+#include <dt-bindings/zmk/bt.h>
+
+/ {
+    keymap {
+        compatible = "zmk,keymap";
+
+        default_layer {
+            bindings = <
+                // ================= LEFT MAIN (3×6) =================
+                &kp TAB      &kp Q        &kp W        &kp E        &kp R        &kp T
+                &kp CAPSLOCK &kp A        &kp S        &kp D        &kp F        &kp G
+                &kp LSHFT    &kp Z        &kp X        &kp C        &kp V        &kp B
+
+                // ================= RIGHT MAIN (3×6) ================
+                &kp Y        &kp U        &kp I        &kp O        &kp P        &kp LBKT
+                &kp H        &kp J        &kp K        &kp L        &kp SEMI     &kp SQT
+                &kp N        &kp M        &kp COMMA    &kp DOT      &kp FSLH     &kp RGUI  // placeholder for "cmn"
+
+                // ================= THUMBS (LEFT 3, RIGHT 3) =========
+                // LEFT: ctrl delete return
+                &kp LCTRL    &kp BSPC     &kp ENTER
+
+                // RIGHT: space cmd option
+                &kp SPACE    &kp LGUI     &kp LALT
+            >;
+        };
+    };
+};
+
+
+
